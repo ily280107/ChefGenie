@@ -1,0 +1,5 @@
+{
+  "name": "ChefGenie AI",
+  "description": "A full-stack style application powered by Gemini. Generate gourmet recipes, visualize nutritional data, create meal plans, and chat with an AI sous-chef in real-time.",
+  "requestFramePermissions": []
+}
